@@ -76,6 +76,8 @@ super_tree.show_tree(2)
 
 ![](https://raw.githubusercontent.com/mljar/supertree/main/media/supertree-random-forest-visualization-v1.1.0.png)
 
+[Compare two bike rental forecasts](examples/BikeRentalExample.ipynb) to see how changing one input moves a prediction to a different leaf. The notebook traces both paths and checks each prediction against the training values.
+
 There are more code snippets in the [examples](examples) directory.
 
 
